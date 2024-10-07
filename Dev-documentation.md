@@ -3,4 +3,4 @@
 - [ECS Component](https://github.com/FppEpitech/R-Type/wiki/ECS-Component)
 - [ECS System]()
 - [Protocol Network]()
-- [Scene Configuration]()
+- [Scene Configuration](https://github.com/FppEpitech/R-Type/wiki/Scene-Configuration)
