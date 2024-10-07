@@ -1,3 +1,4 @@
 # **Here all the different benchmarks of the project:**
 
+- [ECS design pattern benchmark](https://github.com/FppEpitech/R-Type/wiki/ECS-design-pattern-benchmark)
 - [Graphical library benchmark](https://github.com/FppEpitech/R-Type/wiki/Graphical-library-benchmark)
