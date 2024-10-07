@@ -1,5 +1,0 @@
-<map id="SceneManager::ClientSceneManager" name="SceneManager::ClientSceneManager">
-<area shape="rect" id="node1" title="Client ClientSceneManager class. It manages the scenes of the game and the transitions between them." alt="" coords="19,155,222,196"/>
-<area shape="rect" id="node2" href="$classSceneManager_1_1ASceneManager.html" title="Abstract class for the scene manager." alt="" coords="5,80,236,107"/>
-<area shape="rect" id="node3" href="$classSceneManager_1_1ISceneManager.html" title="Interface for the scene manager." alt="" coords="7,5,234,32"/>
-</map>

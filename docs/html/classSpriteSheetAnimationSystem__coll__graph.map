@@ -1,5 +1,0 @@
-<map id="SpriteSheetAnimationSystem" name="SpriteSheetAnimationSystem">
-<area shape="rect" id="node1" title="System to handle sprite sheet animation." alt="" coords="5,155,219,181"/>
-<area shape="rect" id="node2" href="$classASystem.html" title="A basic implementation of the ISystem interface." alt="" coords="72,80,152,107"/>
-<area shape="rect" id="node3" href="$classISystem.html" title="Interface class for ECS systems." alt="" coords="75,5,149,32"/>
-</map>

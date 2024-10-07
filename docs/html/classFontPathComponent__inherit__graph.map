@@ -1,5 +1,0 @@
-<map id="FontPathComponent" name="FontPathComponent">
-<area shape="rect" id="node1" title="Component for handling font paths in the graphical engine." alt="" coords="5,155,159,181"/>
-<area shape="rect" id="node2" href="$classAComponent.html" title="A basic implementation of the IComponent interface." alt="" coords="29,80,135,107"/>
-<area shape="rect" id="node3" href="$classIComponent.html" title="Interface class for ECS components. A component is a modular piece of data that defines specific attr..." alt="" coords="31,5,133,32"/>
-</map>

@@ -1,4 +1,0 @@
-<map id="AComponent" name="AComponent">
-<area shape="rect" id="node1" title="A basic implementation of the IComponent interface." alt="" coords="5,80,112,107"/>
-<area shape="rect" id="node2" href="$classIComponent.html" title="Interface class for ECS components. A component is a modular piece of data that defines specific attr..." alt="" coords="8,5,109,32"/>
-</map>

@@ -1,5 +1,0 @@
-<map id="PlayerInitSystem" name="PlayerInitSystem">
-<area shape="rect" id="node1" title="Initialize a player entity. Set life, position and asset path." alt="" coords="5,155,139,181"/>
-<area shape="rect" id="node2" href="$classASystem.html" title="A basic implementation of the ISystem interface." alt="" coords="32,80,112,107"/>
-<area shape="rect" id="node3" href="$classISystem.html" title="Interface class for ECS systems." alt="" coords="35,5,109,32"/>
-</map>

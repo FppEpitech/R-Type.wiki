@@ -1,5 +1,0 @@
-<map id="ShootSystem" name="ShootSystem">
-<area shape="rect" id="node1" title="Shoot a bullet by a player." alt="" coords="5,155,113,181"/>
-<area shape="rect" id="node2" href="$classASystem.html" title="A basic implementation of the ISystem interface." alt="" coords="19,80,99,107"/>
-<area shape="rect" id="node3" href="$classISystem.html" title="Interface class for ECS systems." alt="" coords="22,5,97,32"/>
-</map>

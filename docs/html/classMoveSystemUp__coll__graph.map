@@ -1,5 +1,0 @@
-<map id="MoveSystemUp" name="MoveSystemUp">
-<area shape="rect" id="node1" title=" " alt="" coords="5,155,131,181"/>
-<area shape="rect" id="node2" href="$classASystem.html" title="A basic implementation of the ISystem interface." alt="" coords="28,80,108,107"/>
-<area shape="rect" id="node3" href="$classISystem.html" title="Interface class for ECS systems." alt="" coords="31,5,105,32"/>
-</map>

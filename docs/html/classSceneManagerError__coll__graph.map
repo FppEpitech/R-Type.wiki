@@ -1,7 +1,0 @@
-<map id="SceneManagerError" name="SceneManagerError">
-<area shape="rect" id="node1" title="Class for ServerSceneManager errors." alt="" coords="5,304,155,331"/>
-<area shape="rect" id="node2" href="$classServerError.html" title="Abstract class for Server errors." alt="" coords="33,229,127,256"/>
-<area shape="rect" id="node3" href="$classAError.html" title="Abstract class for error handling." alt="" coords="49,155,111,181"/>
-<area shape="rect" id="node4" href="$classIError.html" title="Interface for error handling." alt="" coords="51,80,109,107"/>
-<area shape="rect" id="node5" title=" " alt="" coords="23,5,137,32"/>
-</map>

@@ -1,4 +1,0 @@
-<map id="IGraphic" name="IGraphic">
-<area shape="rect" id="node1" title="Interface for the graphic module." alt="" coords="13,5,89,32"/>
-<area shape="rect" id="node2" href="$classGraphicLib.html" title="Raylib graphical library. This library will be compile into a .so file to be use in our gameEngine." alt="" coords="5,80,96,107"/>
-</map>

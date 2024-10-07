@@ -1,5 +1,0 @@
-<map id="SpriteSheetAnimationComponent" name="SpriteSheetAnimationComponent">
-<area shape="rect" id="node1" title="Component for handling sprite sheet animations in the graphical engine. (inherits IComponent)" alt="" coords="5,155,244,181"/>
-<area shape="rect" id="node2" href="$classAComponent.html" title="A basic implementation of the IComponent interface." alt="" coords="71,80,178,107"/>
-<area shape="rect" id="node3" href="$classIComponent.html" title="Interface class for ECS components. A component is a modular piece of data that defines specific attr..." alt="" coords="74,5,175,32"/>
-</map>

@@ -1,6 +1,0 @@
-<map id="GraphicLib::LoadShaderError" name="GraphicLib::LoadShaderError">
-<area shape="rect" id="node1" title="Exception class for handling errors related to loading shaders." alt="" coords="5,229,212,256"/>
-<area shape="rect" id="node2" href="$classAError.html" title="Abstract class for error handling." alt="" coords="77,155,140,181"/>
-<area shape="rect" id="node3" href="$classIError.html" title="Interface for error handling." alt="" coords="80,80,137,107"/>
-<area shape="rect" id="node4" title=" " alt="" coords="51,5,166,32"/>
-</map>

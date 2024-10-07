@@ -1,5 +1,0 @@
-<map id="Position3DComponent" name="Position3DComponent">
-<area shape="rect" id="node1" title="Component for handling 3D positions within the graphical engine." alt="" coords="5,155,172,181"/>
-<area shape="rect" id="node2" href="$classAComponent.html" title="A basic implementation of the IComponent interface." alt="" coords="35,80,142,107"/>
-<area shape="rect" id="node3" href="$classIComponent.html" title="Interface class for ECS components. A component is a modular piece of data that defines specific attr..." alt="" coords="38,5,139,32"/>
-</map>

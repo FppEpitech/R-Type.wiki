@@ -1,5 +1,0 @@
-<map id="MoveEntitiesSystem" name="MoveEntitiesSystem">
-<area shape="rect" id="node1" title="Move all entities based on their positions and velocity." alt="" coords="5,155,161,181"/>
-<area shape="rect" id="node2" href="$classASystem.html" title="A basic implementation of the ISystem interface." alt="" coords="43,80,123,107"/>
-<area shape="rect" id="node3" href="$classISystem.html" title="Interface class for ECS systems." alt="" coords="46,5,121,32"/>
-</map>
