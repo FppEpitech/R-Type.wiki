@@ -10,6 +10,7 @@ Each message sent via UDP is encapsulated in a packet structured as follows:
 - **Version (1 byte)**: Protocol version
 - **Message Type (1 byte)**: Identifies the message type
   - **Client to Server**:
+    - `0x00` -> Init Message
     - `0x01` -> Arrow Key
     - `0x02` -> Alpha Key
     - `0x03` -> Number Key
