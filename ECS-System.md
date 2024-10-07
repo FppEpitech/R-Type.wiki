@@ -125,6 +125,6 @@ Compile your System with this command in your terminal:
 g++ -fPIC -shared -o theNameOfYourSystem.so yourFile.cpp
 ```
 
-Replace 'theNameOfYourSystem' by the name you want to give to your System file, and 'yourFile.cpp' by the MovementSystem.cpp.
+Replace `theNameOfYourSystem` by the name you want to give to your `System file`, and `yourFile.cpp` by the `MovementSystem.cpp`.
 
-Finally, place your file .so in the Server/lib/systems/ folder. The system will be automatically loaded when the game Engine will be running.
+Finally, place your file `.so` in the **Server/lib/systems/ folder**. The system will be automatically loaded when the game Engine will be running.
