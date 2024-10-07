@@ -86,8 +86,7 @@ So, to define your entity, just list all the components that it needs:
         [
             "Position.so",
             "Color.so",
-            "Direction.so",
-            ...
+            "Direction.so"
         ]
     ]
 } 
@@ -103,9 +102,8 @@ To defines systems, just list all the systems in the same list:
 ```json
 {
     "systems": [
-        "system1.so"
+        "system1.so",
         "system2.so"
-        ...
     ]
 }
 ```
