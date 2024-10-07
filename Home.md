@@ -4,6 +4,6 @@
 - [Developer documentation](https://github.com/FppEpitech/R-Type/wiki/Dev-documentation)
 
 The other documents are:
-- [Readme]()
+- [Readme](https://github.com/FppEpitech/R-Type/wiki/readme)
 - [Doxygen Documentation]()
 - [Contributing]()
