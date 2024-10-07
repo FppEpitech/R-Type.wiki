@@ -5,5 +5,5 @@
 
 The other documents are:
 - [Readme](https://github.com/FppEpitech/R-Type/wiki/readme)
-- [Doxygen Documentation](https://html-preview.github.io/?url=https://github.com/FppEpitech/R-Type/wiki/docs/index.html)
+- [Doxygen Documentation](https://github.com/FppEpitech/R-Type/wiki/index.html)
 - [Contributing]()
