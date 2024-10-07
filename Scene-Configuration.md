@@ -11,11 +11,11 @@ Scene configuration allows the game many things:
 
 To create configuration files, make sure to clone the repository using this command:
 
-```shell
+```sh
 git clone https://github.com/FppEpitech/R-Type.git
 ```
 or
-```shell
+```sh
 git clone git@github.com:FppEpitech/R-Type.git
 ```
 
