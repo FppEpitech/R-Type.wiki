@@ -1,0 +1,6 @@
+<map id="InitShader::JsonError" name="InitShader::JsonError">
+<area shape="rect" id="node1" title="Exception class for JSON&#45;related errors." alt="" coords="5,229,160,256"/>
+<area shape="rect" id="node2" href="$classAError.html" title="Abstract class for error handling." alt="" coords="51,155,114,181"/>
+<area shape="rect" id="node3" href="$classIError.html" title="Interface for error handling." alt="" coords="54,80,111,107"/>
+<area shape="rect" id="node4" title=" " alt="" coords="25,5,140,32"/>
+</map>

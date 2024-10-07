@@ -1,0 +1,4 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" href="$classIGraphic.html" title="Interface for the graphic module." alt="" coords="5,5,81,32"/>
+<area shape="rect" id="node2" href="$classGraphicLib.html" title="Raylib graphical library. This library will be compile into a .so file to be use in our gameEngine." alt="" coords="129,5,220,32"/>
+</map>

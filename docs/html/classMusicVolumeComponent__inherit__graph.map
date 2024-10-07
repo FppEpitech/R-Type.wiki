@@ -1,0 +1,5 @@
+<map id="MusicVolumeComponent" name="MusicVolumeComponent">
+<area shape="rect" id="node1" title="Component for the music volume." alt="" coords="5,155,189,181"/>
+<area shape="rect" id="node2" href="$classAComponent.html" title="A basic implementation of the IComponent interface." alt="" coords="44,80,151,107"/>
+<area shape="rect" id="node3" href="$classIComponent.html" title="Interface class for ECS components. A component is a modular piece of data that defines specific attr..." alt="" coords="47,5,148,32"/>
+</map>

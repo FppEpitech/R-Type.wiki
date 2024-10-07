@@ -1,0 +1,30 @@
+<map id="AComponent" name="AComponent">
+<area shape="rect" id="node1" title="A basic implementation of the IComponent interface." alt="" coords="155,664,261,691"/>
+<area shape="rect" id="node3" href="$classColourComponent.html" title="Component for handling RGBA color values within the graphical engine." alt="" coords="359,5,498,32"/>
+<area shape="rect" id="node4" href="$classDrawableComponent.html" title="Component Drawable for R&#45;Type Game." alt="" coords="349,56,508,83"/>
+<area shape="rect" id="node5" href="$classFontPathComponent.html" title="Component for handling font paths in the graphical engine." alt="" coords="352,107,505,133"/>
+<area shape="rect" id="node6" href="$classGravityComponent.html" title="Component Gravity for R&#45;Type Game." alt="" coords="356,157,501,184"/>
+<area shape="rect" id="node7" href="$classLifeComponent.html" title="Component Life for R&#45;Type Game." alt="" coords="368,208,489,235"/>
+<area shape="rect" id="node8" href="$classMaterialMapComponent.html" title="Component for handling different types of material maps within the graphical engine." alt="" coords="339,259,518,285"/>
+<area shape="rect" id="node9" href="$classMusicPathComponent.html" title="Component for handling font paths in the graphical engine." alt="" coords="347,309,510,336"/>
+<area shape="rect" id="node10" href="$classMusicPitchComponent.html" title="Component for the music pitch." alt="" coords="345,360,512,387"/>
+<area shape="rect" id="node11" href="$classMusicVolumeComponent.html" title="Component for the music volume." alt="" coords="337,411,521,437"/>
+<area shape="rect" id="node12" href="$classObjPathComponent.html" title="Component for handling paths in the graphical engine." alt="" coords="355,461,502,488"/>
+<area shape="rect" id="node13" href="$classPlanetComponent.html" title="Component Planet for R&#45;Type Game." alt="" coords="359,512,498,539"/>
+<area shape="rect" id="node14" href="$classPlayerComponent.html" title="Component PlayerComponent for R&#45;Type Game." alt="" coords="359,563,498,589"/>
+<area shape="rect" id="node15" href="$classPosition2DComponent.html" title="Component Position 2D for the graphical engine. (inherits IComponent)" alt="" coords="345,613,512,640"/>
+<area shape="rect" id="node16" href="$classPosition3DComponent.html" title="Component for handling 3D positions within the graphical engine." alt="" coords="345,664,512,691"/>
+<area shape="rect" id="node17" href="$classScaleComponent.html" title="Component for handling scale within the graphical engine." alt="" coords="363,715,495,741"/>
+<area shape="rect" id="node18" href="$classShootComponent.html" title="Component Shoot for R&#45;Type Game." alt="" coords="361,765,496,792"/>
+<area shape="rect" id="node19" href="$classSize1DComponent.html" title="Component for handling size in one dimension within the graphical engine." alt="" coords="357,816,500,843"/>
+<area shape="rect" id="node20" href="$classSoundPathComponent.html" title="Component for handling font paths in the graphical engine." alt="" coords="346,867,511,893"/>
+<area shape="rect" id="node21" href="$classSoundPitchComponent.html" title="Component for the sound pitch." alt="" coords="344,917,513,944"/>
+<area shape="rect" id="node22" href="$classSoundVolumeComponent.html" title="Component for the sound volume." alt="" coords="335,968,522,995"/>
+<area shape="rect" id="node23" href="$classSpeedComponent.html" title="Component Speed for R&#45;Type Game." alt="" coords="360,1019,497,1045"/>
+<area shape="rect" id="node24" href="$classSpriteSheetAnimationComponent.html" title="Component for handling sprite sheet animations in the graphical engine. (inherits IComponent)" alt="" coords="309,1069,548,1096"/>
+<area shape="rect" id="node25" href="$classTextComponent.html" title="Component for handling text in the graphical engine. (inherits IComponent)" alt="" coords="367,1120,491,1147"/>
+<area shape="rect" id="node26" href="$classTexturePathComponent.html" title="Component for handling paths in the graphical engine." alt="" coords="342,1171,515,1197"/>
+<area shape="rect" id="node27" href="$classTextureRectComponent.html" title="Component for handling Texture Rect in the graphical engine." alt="" coords="341,1221,516,1248"/>
+<area shape="rect" id="node28" href="$classVelocityComponent.html" title="Component Velocity for R&#45;Type Game." alt="" coords="354,1272,503,1299"/>
+<area shape="rect" id="node2" href="$classIComponent.html" title="Interface class for ECS components. A component is a modular piece of data that defines specific attr..." alt="" coords="5,664,107,691"/>
+</map>

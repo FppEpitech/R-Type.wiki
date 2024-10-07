@@ -1,0 +1,5 @@
+<map id="ShootInitSystem" name="ShootInitSystem">
+<area shape="rect" id="node1" title="Initialize a shoot entity." alt="" coords="5,155,135,181"/>
+<area shape="rect" id="node2" href="$classASystem.html" title="A basic implementation of the ISystem interface." alt="" coords="30,80,110,107"/>
+<area shape="rect" id="node3" href="$classISystem.html" title="Interface class for ECS systems." alt="" coords="33,5,107,32"/>
+</map>

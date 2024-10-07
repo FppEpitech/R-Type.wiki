@@ -1,0 +1,6 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" href="$classSceneManager_1_1ISceneManager.html" title="Interface for the scene manager." alt="" coords="5,46,232,73"/>
+<area shape="rect" id="node2" href="$classSceneManager_1_1ASceneManager.html" title="Abstract class for the scene manager." alt="" coords="280,46,511,73"/>
+<area shape="rect" id="node3" href="$classSceneManager_1_1ClientSceneManager.html" title="Client ClientSceneManager class. It manages the scenes of the game and the transitions between them." alt="" coords="561,5,763,47"/>
+<area shape="rect" id="node4" href="$classSceneManager_1_1ServerSceneManager.html" title="Server ServerSceneManager class. It manages the scenes of the game and the transitions between them." alt="" coords="559,71,765,112"/>
+</map>

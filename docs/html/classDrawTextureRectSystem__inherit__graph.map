@@ -1,0 +1,5 @@
+<map id="DrawTextureRectSystem" name="DrawTextureRectSystem">
+<area shape="rect" id="node1" title="System to draw an Texture Rect." alt="" coords="5,155,188,181"/>
+<area shape="rect" id="node2" href="$classASystem.html" title="A basic implementation of the ISystem interface." alt="" coords="57,80,137,107"/>
+<area shape="rect" id="node3" href="$classISystem.html" title="Interface class for ECS systems." alt="" coords="59,5,134,32"/>
+</map>

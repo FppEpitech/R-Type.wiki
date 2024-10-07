@@ -1,0 +1,13 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" href="$classInitShader_1_1JsonError.html" title="Exception class for JSON&#45;related errors." alt="" coords="5,115,160,141"/>
+<area shape="rect" id="node2" href="$classIError.html" title="Interface for error handling." alt="" coords="208,89,265,116"/>
+<area shape="rect" id="node3" href="$classAError.html" title="Abstract class for error handling." alt="" coords="313,115,376,141"/>
+<area shape="rect" id="node4" href="$classClientError.html" title="Abstract class for client errors." alt="" coords="490,5,581,32"/>
+<area shape="rect" id="node5" href="$classGraphicLib_1_1LoadShaderError.html" title="Exception class for handling errors related to loading shaders." alt="" coords="432,56,639,83"/>
+<area shape="rect" id="node6" href="$classGraphicLib_1_1WrongCurrentShaderName.html" title="Exception class for handling errors related to the current shader name." alt="" coords="441,107,630,149"/>
+<area shape="rect" id="node7" href="$classSceneManager_1_1SceneManagerErrors.html" title="Class for the scene manager errors." alt="" coords="424,173,647,214"/>
+<area shape="rect" id="node9" href="$classServerError.html" title="Abstract class for Server errors." alt="" coords="488,239,583,265"/>
+<area shape="rect" id="node8" href="$classSceneManager_1_1SceneManagerJsonErrors.html" title="Class for the scene manager json errors." alt="" coords="695,173,917,214"/>
+<area shape="rect" id="node10" href="$classSceneManagerError.html" title="Class for ServerSceneManager errors." alt="" coords="731,239,881,265"/>
+<area shape="rect" id="node11" href="$classSceneManagerJsonError.html" title="Class for the Server SceneManager json errors." alt="" coords="965,239,1141,265"/>
+</map>

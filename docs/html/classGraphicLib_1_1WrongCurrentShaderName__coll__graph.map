@@ -1,0 +1,6 @@
+<map id="GraphicLib::WrongCurrentShaderName" name="GraphicLib::WrongCurrentShaderName">
+<area shape="rect" id="node1" title="Exception class for handling errors related to the current shader name." alt="" coords="5,229,195,271"/>
+<area shape="rect" id="node2" href="$classAError.html" title="Abstract class for error handling." alt="" coords="69,155,131,181"/>
+<area shape="rect" id="node3" href="$classIError.html" title="Interface for error handling." alt="" coords="71,80,129,107"/>
+<area shape="rect" id="node4" title=" " alt="" coords="43,5,157,32"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="PlanetRestartSystem" name="PlanetRestartSystem">
+<area shape="rect" id="node1" title="Restart a planet if it leave the screen." alt="" coords="5,155,164,181"/>
+<area shape="rect" id="node2" href="$classASystem.html" title="A basic implementation of the ISystem interface." alt="" coords="45,80,125,107"/>
+<area shape="rect" id="node3" href="$classISystem.html" title="Interface class for ECS systems." alt="" coords="47,5,122,32"/>
+</map>

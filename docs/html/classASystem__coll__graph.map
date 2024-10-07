@@ -1,0 +1,4 @@
+<map id="ASystem" name="ASystem">
+<area shape="rect" id="node1" title="A basic implementation of the ISystem interface." alt="" coords="5,80,85,107"/>
+<area shape="rect" id="node2" href="$classISystem.html" title="Interface class for ECS systems." alt="" coords="8,5,83,32"/>
+</map>
