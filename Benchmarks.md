@@ -4,3 +4,4 @@
 - [Graphical library benchmark](https://github.com/FppEpitech/R-Type/wiki/Graphical-library-benchmark)
 - [JsonCpp Benchmark](https://github.com/FppEpitech/R-Type/wiki/Benchmark-Jsoncpp)
 - [VCPKG Benchmark](https://github.com/FppEpitech/R-Type/wiki/Benchmark-Package-Manager)
+- [Asio Benchmark](https://github.com/FppEpitech/R-Type/wiki/Benchmark-Asio)
