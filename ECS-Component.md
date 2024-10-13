@@ -2,7 +2,7 @@
 
 ### What's a Component?
 
-In our game engine, a **component** is a data structure that holds specific attributes related to an entity. Components are pure data; they do not contain any logic or behavior.
+In our game engine, a **component** is a data structure that holds specific attributes related to an entity. Components are pure data, they do not contain any logic or behavior.
 
 #### Examples of Components:
 
@@ -17,96 +17,41 @@ In our game engine, we enable developers and the community to create their own c
 
 #### Step 1: Create the Header File
 
-First, create a new file named `VelocityComponent.hpp`. Include the `IComponent` header file located in the `Server/include/` folder:
+First, create a new file named `VelocityComponent.hpp`. Include the `IComponent` header file located in the `Engine/Shared/Interface/` folder:
 
 ```cpp
-#include "Server/include/IComponent.hpp"
+#include "Engine/Shared/Interface/IComponent.hpp"
 ```
 
 #### Step 2: Define Your Component Class
 
-Create your component class and ensure it inherits from the IComponent class.
+Create your component class and ensure it inherits from the AComponent class.
 
 ```cpp
-#include "Server/include/IComponent.hpp"
+#include "Engine/Shared/Interface/IComponent.hpp"
 
-class Velocity : public IComponent
+class Velocity : public AComponent
 {
     // Class content will go here
 };
 ```
 
-#### Step 3: Implement the `getType()` Method
-
-Since `IComponent` has a pure virtual method `getType()`, you must implement it in your component. This method allows systems to cast your component by its type. Ensure your type is unique to avoid conflicts with other components.
-
-```cpp
-#include "Server/include/IComponent.hpp"
-
-class Velocity : public IComponent
-{
-public:
-    const std::string &getType() // Override the pure virtual method of IComponent
-    {
-        return _type;
-    };
-
-private:
-    std::string _type = "Velocity";
-};
-```
-
-#### Step 4: Create a Constructor with the Data You Need
+#### Step 3: Create a Constructor with the Data You Need
 
 In a `Velocity` component, you likely need `x` and `y` values for speed. Define these values in the constructor.
 
 ```cpp
-#include "Server/include/IComponent.hpp"
+#include "Engine/Shared/Interface/IComponent.hpp"
 
-class Velocity : public IComponent
+class Velocity : public AComponent
 {
 public:
     float x = 0.0f;  // Velocity x
     float y = 0.0f;  // Velocity y
 
     Velocity(float x = 0.0f, float y = 0.0f) : x(x), y(y) {} // Constructor for Velocity component
-
-    const std::string &getType()
-    {
-        return _type;
-    };
-
-private:
-    std::string _type = "Velocity"; // Unique type name for this component
 };
 ```
 
-**Using the Component in the Game Engine**
-
-Once your component is created, follow these steps to make it accessible to the game engine.
-
-#### Step 5: Create a `.cpp` File with `loadComponentInstance`
-
-Create a `.cpp` file (e.g., `VelocityComponent.cpp`) and add this code:
-
-```cpp
-#include "VelocityComponent.hpp"
-
-extern "C" IComponent* loadComponentInstance() {
-    return new Velocity();
-}
-```
-
-Here the content:
-
-- You included your `hpp` file previously created with your component.
-- Then the `loadComponentInstance` is the main function of your Component. When the game Engine will open your component, it's going to call the `loadComponentInstance()` function to get your `Velocity`. So be careful, `loadComponentInstance` is very **IMPORTANT!**
-
-Compile your component thanks to this command in your **terminal**:
-```shell
-g++ -fPIC -shared -o theNameOfYourComponent.so yourFile.cpp
-```
-
-You created a file name `theNameOfYourComponent.so`, to use it in the game Engine, you just have to put this file in the `Server/lib/components/` folder.
-The Game Engine will automatically open your file when running.
+Now you've created your file, you'll be able to compile it in your systems. It's up to the systems to compile the components they need to use them.
 
