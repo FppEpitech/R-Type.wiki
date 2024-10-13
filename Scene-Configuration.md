@@ -5,26 +5,13 @@ Scene configuration allows the game many things:
 - Making an unlimited amount of levels (Server side)
 - Making an unlimited amount of menus (Client side)
 - Changing the game configuration at run time (No need to compile the game again)
-- Being a user-friendly system (By reading the documentation, a user should be able to modify or create its own game configuration)
-
-#### How to clone the repository ?
-
-To create configuration files, make sure to clone the repository using this command:
-
-```sh
-git clone https://github.com/FppEpitech/R-Type.git
-```
-or
-```sh
-git clone git@github.com:FppEpitech/R-Type.git
-```
+- Having a user-friendly system (By reading the documentation, a user should be able to modify or create its own game configuration)
 
 ### From what is a configuration composed of ?
 
 #### Creating the file:
 
-- For the server, make sure to go in this folder: Server/config/scenes/
-- For the client, make sure to go in this folder: Client/config/scenes/
+For both client and server, make sure to go in this folder: `Game/GameData/Scenes/`
 
 Now that you're in the right folder, you can create your configuration file, create a file named as you want in this directory.
 
@@ -35,29 +22,29 @@ Each configuration file is written the same way. Here's an example of a file:
 ```json
 {
     "keyBinds": [
-        {
-            "key": "KEY_APOSTROPHE",
-            "path" : ""
-        }
     ],
     "entities": [
-        [
-
-        ]
     ],
     "systems": [
-    ]
+    ],
+    "networkUpdate": [
+    ],
+    "menus": {
+        "keyBinds": [
+        ]
+    }
 }
 ```
 
-In this file, you can see 3 parts:
+Note that the `menus` field isn't taken in account by the server side.
 
-### The key binds:
+In this file, you can see 5 parts:
+
+### The key Binds:
 
 This part is an array of objects. Each object is composed of:
 
 - A **Key**: A string which represents a keyboard input. (You can see the correspondences [Key-map](https://github.com/FppEpitech/R-Type/blob/main/Engine/Shared/Enum/KeyMap.hpp))
-
 
 
 - A Path: 
@@ -67,7 +54,7 @@ This part is an array of objects. Each object is composed of:
 
 Obviously, you can create as many key binds as you want In the limit of physical key binds.
 
-### The entities:
+### The Entities:
 
 An entity is an object that is represented by a list of components. To see more details about components, check [here](https://github.com/FppEpitech/R-Type/wiki/ECS-Component).
 
@@ -78,48 +65,93 @@ For example, a wall can be represented by these components:
 - Direction
 - etc...
 
-So, to define your entity, just list all the components that it needs:
+So, to define entities, just list initialization systems of the entities you want:
 
 ```json
 {
     "entities": [
-        [
-            "Position.so",
-            "Color.so",
-            "Direction.so"
-        ]
+        "libsystem_initBackground.so",
+        ...
     ]
 } 
 ```
 
-If you want multiple entities, just make multiple arrays of components.
-
-### The systems
+### The Systems
 
 A system is a function that modifies components of entities. To see more details about systems, check [here](https://github.com/FppEpitech/R-Type/wiki/ECS-System).
+
+All the systems will be run every game loop.
 
 To defines systems, just list all the systems in the same list:
 ```json
 {
     "systems": [
-        "system1.so",
-        "system2.so"
+        "libsystem_moveEntities.so",
+        "libsystem_shootDestroy.so",
+        ...
     ]
 }
 ```
 
+### The Network updates
+
+The network updates part contains a list of objects, where each object links a component to a system.
+
+These systems are used when the server sends updates to the client. If the update concerns a component that is listed in this object, the client will trigger the linked system.
+
+Here's an example of a scene with nothing except network updates:
+```json
+{
+    "networkUpdate": [
+        {
+            "component": "Position2DComponent",
+            "path": "libupdate_position_component.so"
+        }
+    ]
+}
+
+```
+
+
+### The Menus
+
+The menus part only contains key binds to swap to menus.
+
+Since the server has no menus, the server can't read this part.
+
+In the key binds of the menus part, you can only put keys that links to menus json files.
+
+For example, if you want a scene with nothing except a key bind to swap to a menu, you can do this:
+
+```json
+{
+    "menus": {
+        "keyBinds": [
+            {
+                "key": "KEY_SPACE",
+                "path": "nextMenu.json"
+            }
+        ]
+    }
+}
+
+```
+
 ### There are different types of systems !
 
-There are systems that are only runnable from user inputs, like the "move" system, which can only be triggered by Z for example. (Non-exhaustive)
+There are systems that are only runnable from user inputs, like the "move" system, which can only be triggered by Z for example. (Non-exhaustive) (Has to be put in key binds part)
 
-And there are systems that can be run at any time, like the "display", which can be call every second to display for example.
+There are systems that can be run at any time, like the "display", which can be call every second to display for example. (Has to be put in systems part)
 
+There are systems that initialize entities, which are run only one time. (Has to be put in entities part)
 
 
 ### How to write your own configuration ?
 
 To write your own configuration file, you'll need to think about which key binds do you want to set up or not, and to which action will they be linked. Either switching scene or running a system.
 
-You'll also need to think about which entities you'll need, from which components are they going to be composed and how many you'll need.
+You'll also need to think about which entities you'll need, from which systems are they going to be composed, and how many you'll need.
+
+Then, what network updates do you need, and which menus do you want to link to which scenes.
 
 Finally, don't forget to list all the systems of the scene.
