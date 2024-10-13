@@ -1,4 +1,4 @@
-# Why Choose `jsoncpp` for JSON Data Management in C++
+# Why Choosing `jsoncpp` for JSON Data Management in C++
 
 When choosing a JSON library for C++ development, several factors come into play: ease of use, performance, memory efficiency, feature completeness, and community support. This benchmark explores the benefits of using `jsoncpp` over other JSON libraries available in C++.
 
