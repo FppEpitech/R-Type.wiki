@@ -46,11 +46,26 @@ This part is an array of objects. Each object is composed of:
 
 - A **Key**: A string which represents a keyboard input. (You can see the correspondences [Key-map](https://github.com/FppEpitech/R-Type/blob/main/Engine/Shared/Enum/KeyMap.hpp))
 
+- A **Path**: 
+    - The type of system that an input should run (For example, pressing Z can run the "move" system)
+    - The name of another configuration file.
 
-- A Path: 
-
- - The type of system that an input should run (For example, pressing Z can run the "move" system)
- - The name of another configuration file.
+To defines key binds, just list all the keys and all the systems in a list of json objects:
+```json
+{
+    "keyBinds": [
+        {
+            "key": "KEY_W",
+            "path" : "libsystem_moveUp.so"
+        },
+        {
+            "key": "KEY_SPACE",
+            "path": "libsystem_shoot.so"
+        },
+        ...
+    ]
+}
+```
 
 Obviously, you can create as many key binds as you want In the limit of physical key binds.
 
@@ -106,7 +121,8 @@ Here's an example of a scene with nothing except network updates:
         {
             "component": "Position2DComponent",
             "path": "libupdate_position_component.so"
-        }
+        },
+        ...
     ]
 }
 
@@ -130,7 +146,8 @@ For example, if you want a scene with nothing except a key bind to swap to a men
             {
                 "key": "KEY_SPACE",
                 "path": "nextMenu.json"
-            }
+            },
+            ...
         ]
     }
 }
