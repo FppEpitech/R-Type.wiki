@@ -36,3 +36,5 @@ There are many databases available on the market, Postgres, MariaDB, SQL Server.
 
 ## Conclusion
 SQLite is an optimal choice for an R-Type game database due to its simplicity, ease of integration, and performance characteristics suited for single-user environments. Its minimal setup requirements allow any developer to run the game seamlessly without extensive configuration, providing a smooth experience for end users and developers alike.
+
+We decided to use the sqlite3 original package, available as sqlite3 on vcpkg, to use it on our C++ project.
