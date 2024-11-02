@@ -15,12 +15,6 @@ ABINetwork is a network interface for managing communication between the server 
 
 Table des Matières
 
-    1.     Namespace structure
-    2.     Functions of Package Management
-    3.     User Management and Authentication
-    4.     Room and Communication Management
-    5.     Package Formats and Dependencies
-
 ***
 
 ## Namespace structure
