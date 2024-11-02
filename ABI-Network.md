@@ -17,7 +17,7 @@ ABINetwork is a network interface for managing communication between the server 
 #### Table of contents
 
 1. [Namespace structure](https://github.com/FppEpitech/R-Type/wiki/ABI-Network#namespace-structure)
-2. Functions of Package Management
+2. [Functions of Package Management](https://github.com/FppEpitech/R-Type/wiki/ABI-Network#package-management-functions)
 3. Room and Communication Management
 4. Room and Communication Management
 5. Package Formats and Dependencies
