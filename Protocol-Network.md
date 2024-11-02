@@ -78,18 +78,20 @@ Used to check data integrity. The checksum is calculated on the whole packet (he
 
 **Header (12 bytes):**
 - **Version**: `0x01` (1 byte)
-- **Message Type**: `0x02` (1 byte)
+- **Message Type**: `0x00` (1 byte) (Login Message)
 - **Message ID**: `0x0001` (2 bytes)
 - **Token**: `0xDEADBEEF` (4 bytes)
-- **Payload Length**: `0x00000001` (4 bytes)
+- **Payload Length**: `0x00000009` (4 bytes)
 
-**Payload (1 byte):**
-- **Payload**: `0x17` (W key)
+**Payload (9 byte):**
+- **Payload**: 
+  * `0x41 0x78 0x65 0x6C` (Axel as username)
+  * `0x52 0x54 0x59 0x50 0x45` (RTYPE as password)
 
 **Checksum (2 bytes):**
 - Suppose the checksum calculates to `0xF0F0`.
 
 **Final Packet**:
-**01 02 00 01 DE AD BE EF 00 00 00 01 17 F0 F0**
+**01 02 00 01 DE AD BE EF 00 00 00 09 41 78 65 6c 52 54 59 50 45 F0 F0**
 
 This packet represents a client with token `0xDEADBEEF` sending a UDP message indicating that the 'W' key has been pressed.
