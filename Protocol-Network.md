@@ -35,14 +35,18 @@ Each message sent via UDP is encapsulated in a packet structured as follows:
 #### Payload (varies based on Message Type)
 Contains data specific to the type of message.
 
-##### Message Types (Client -> Server):
-1. **Message Type `0x01` (Arrow Key)**:
-    - `0x01` -> Up key
-    - `0x02` -> Right key
-    - `0x03` -> Down key
-    - `0x04` -> Left key
+##### Message Types:
+1. **Message Type `0x00` (Login Message)**:
+    Client -> Server:
+       - Username entered
+       - Password entered
 
-2. **Message Type `0x02` (Alpha Key)**:
+    Server -> Client:
+       - True if Client have right Username and Password.
+       Or
+       - False if Client doesn't have right Username and Password.
+
+2. **Message Type `0x01` (Register Message)**:
     - `0x01` -> 'A' key
     - `0x02` -> 'B' key
     - `0x03` -> 'C' key
