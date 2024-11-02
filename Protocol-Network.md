@@ -37,7 +37,7 @@ Each message sent via UDP is encapsulated in a packet structured as follows:
 #### Payload (varies based on Message Type)
 Contains data specific to the type of message.
 
-##### Message Types:
+##### Few exemples of Message Types Payload:
 1. **Message Type `0x00` (Login Message)**:
     * Client -> Server:
        - Username entered
@@ -49,33 +49,27 @@ Contains data specific to the type of message.
        - False if Client doesn't have right Username and Password.
 
 2. **Message Type `0x01` (Register Message)**:
-    - `0x01` -> 'A' key
-    - `0x02` -> 'B' key
-    - `0x03` -> 'C' key
-    - `0x04` -> 'D' key
-    - ...
-    - `0x1A` -> 'Z' key
+    * Client -> Server:
+       - Username entered to register
+       - Password entered to register
 
-3. **Message Type `0x03` (Number Key)**:
-    - `0x01` -> '1' key
-    - `0x02` -> '2' key
-    - `0x03` -> '3' key
-    - `0x04` -> '4' key
-    - `0x05` -> '5' key
-    - `0x06` -> '6' key
-    - `0x07` -> '7' key
-    - `0x08` -> '8' key
-    - `0x09` -> '9' key
-    - `0x0A` -> '0' key
 
-4. **Message Type `0x04` (Special Key)**:
-    - `0x01` -> Space key
-    - `0x02` -> Enter key
-    - `0x03` -> Escape key
-    - `0x04` -> Backspace key
-    - `0x05` -> Tab key
-    - ...
-    - `0x15` -> F12 key
+4. **Message Type `0x04` (Update Component Message)**:
+    * Server -> Client (Data depend of the Component):
+       * `PositionComponent`
+           - Index of Entity to update
+           - Position in X
+           - Position in Y
+
+5. **Message Type `0x0C` (Key Message)**:
+    * Client -> Server (Data depend of the key pressed):
+       * `KEY A`
+           - Int (65)
+       * `KEY SPACE`
+           - Int (32)
+       * `KEY Mouse Left Click`
+           - Int (501)
+       * ...
 
 #### Checksum (2 bytes)
 Used to check data integrity. The checksum is calculated on the whole packet (header + payload) using a simple checksum.
