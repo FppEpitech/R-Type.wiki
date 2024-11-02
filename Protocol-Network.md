@@ -94,4 +94,4 @@ Used to check data integrity. The checksum is calculated on the whole packet (he
 **Final Packet**:
 **01 02 00 01 DE AD BE EF 00 00 00 09 41 78 65 6c 52 54 59 50 45 F0 F0**
 
-This packet represents a client with token `0xDEADBEEF` sending a UDP message indicating that the 'W' key has been pressed.
+This packet represents a client with token `0xDEADBEEF` sending a UDP message indicating he wants to connect with username Axel and password RTYPE.
