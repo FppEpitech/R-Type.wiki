@@ -37,11 +37,13 @@ Contains data specific to the type of message.
 
 ##### Message Types:
 1. **Message Type `0x00` (Login Message)**:
-    Client -> Server:
+    * Client -> Server:
        - Username entered
        - Password entered
 
-    Server -> Client:
+    * 
+***
+Server -> Client:
        - True if Client have right Username and Password.
        Or
        - False if Client doesn't have right Username and Password.
@@ -97,3 +99,9 @@ Used to check data integrity. The checksum is calculated on the whole packet (he
 **01 02 00 01 DE AD BE EF 00 00 00 01 17 F0 F0**
 
 This packet represents a client with token `0xDEADBEEF` sending a UDP message indicating that the 'W' key has been pressed.
+
+***
+
+***
+
+***
