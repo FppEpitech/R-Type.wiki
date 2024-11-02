@@ -90,14 +90,14 @@ These functions are designed to extract specific information from UDP packets an
 
 ### Room management functions ensure that each client is placed in the room of their choice or creates a new one:
 
-    ### Create and join rooms:
-        * getCreateRoomInfoFromPacket: Extracts information to create a room (name, capacity, game type).
+### Create and join rooms:
+* getCreateRoomInfoFromPacket: Extracts information to create a room (name, capacity, game type).
 
-        * getJoinRoomInfoFromPacket: Retrieves room access information from an existing package.
+* getJoinRoomInfoFromPacket: Retrieves room access information from an existing package.
 
-        * sendPacketAllowedToinRoom: Allows a client to join a specific room and provides the TCP port.
+* sendPacketAllowedToinRoom: Allows a client to join a specific room and provides the TCP port.
 
-    ### Sending room information:
-        * sendPacketRooms: Sends the client information about all available rooms, ideal for displaying a list of rooms.
+### Sending room information:
+* sendPacketRooms: Sends the client information about all available rooms, ideal for displaying a list of rooms.
 
-        * sendPacketRoomCreated: Sends a confirmation message for the creation of a room, containing essential details.
+* sendPacketRoomCreated: Sends a confirmation message for the creation of a room, containing essential details.
