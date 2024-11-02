@@ -7,3 +7,5 @@
 - [Asio Benchmark](https://github.com/FppEpitech/R-Type/wiki/Benchmark-Asio)
 - [Database Benchmark](https://github.com/FppEpitech/R-Type/wiki/Benchmark-Database)
 - [Hashing Library Benchmark](https://github.com/FppEpitech/R-Type/wiki/Benchmark-Hashing-lib)
+- [Benchmark Scripting Language](https://github.com/FppEpitech/R-Type/wiki/Benchmark-Scripting-Language)
+- [Benchmark Lua Sol2](https://github.com/FppEpitech/R-Type/wiki/Benchmark-Lua-Sol2)
