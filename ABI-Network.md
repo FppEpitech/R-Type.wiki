@@ -19,3 +19,10 @@ Table des Matières
     [Formats de Paquets et Dépendances](https://github.com/FppEpitech/R-Type/wiki/ABI-Network/_edit#formats-de-paquets-et-d%C3%A9pendances)
 
 ***
+
+Namespace structure
+
+The ABINetwork namespace centralizes network functions, and each function manages a specific aspect of client-server communication:
+
+    *createServer: Initializes a network unit that acts as a server, allowing connections and the creation of game rooms.
+    *createClient: Initializes a network unit that acts as client, allowing to receive information from the server and update the graph 
