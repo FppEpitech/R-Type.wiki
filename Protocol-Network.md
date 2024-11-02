@@ -71,6 +71,8 @@ Contains data specific to the type of message.
            - Int (501)
        * ...
 
+**Of course each data are encoded in binary before to be send**
+
 #### Checksum (2 bytes)
 Used to check data integrity. The checksum is calculated on the whole packet (header + payload) using a simple checksum.
 
