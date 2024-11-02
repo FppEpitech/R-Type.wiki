@@ -29,5 +29,5 @@ ABINetwork is a network interface for managing communication between the server 
 
 The ABINetwork namespace centralizes network functions, and each function manages a specific aspect of client-server communication:
 
-    *createServer: Initializes a network unit that acts as a server, allowing connections and the creation of game rooms.
-    *createClient: Initializes a network unit that acts as client, allowing to receive information from the server and update the graph 
+* createServer: Initializes a network unit that acts as a server, allowing connections and the creation of game rooms.
+* createClient: Initializes a network unit that acts as client, allowing to receive information from the server and update the graph 
