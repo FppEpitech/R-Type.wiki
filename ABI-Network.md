@@ -18,7 +18,7 @@ ABINetwork is a network interface for managing communication between the server 
 
 1. [Namespace structure](https://github.com/FppEpitech/R-Type/wiki/ABI-Network#namespace-structure)
 2. [Functions of Package Management](https://github.com/FppEpitech/R-Type/wiki/ABI-Network#package-management-functions)
-3. Room and Communication Management
+3. [User Management and Authentication] (https://github.com/FppEpitech/R-Type/wiki/ABI-Network#user-management-and-authentication)
 4. Room and Communication Management
 5. Package Formats and Dependencies
 
@@ -78,3 +78,26 @@ These functions are designed to extract specific information from UDP packets an
 * sendPacketAssignToken: Sends the entity ID and a token to the client to uniquely identify the connection.
 
 * sendPacketWrongRoomPassword and sendPacketFullRoom: Inform the customer if password is incorrect or room is full.
+
+
+
+
+***
+
+
+
+## Room and Communication Management
+
+### Room management functions ensure that each client is placed in the room of their choice or creates a new one:
+
+    ### Create and join rooms:
+        * getCreateRoomInfoFromPacket: Extracts information to create a room (name, capacity, game type).
+
+        * getJoinRoomInfoFromPacket: Retrieves room access information from an existing package.
+
+        * sendPacketAllowedToinRoom: Allows a client to join a specific room and provides the TCP port.
+
+    ### Sending room information:
+        * sendPacketRooms: Sends the client information about all available rooms, ideal for displaying a list of rooms.
+
+        * sendPacketRoomCreated: Sends a confirmation message for the creation of a room, containing essential details.
