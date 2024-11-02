@@ -23,30 +23,30 @@ The following Lua functions are provided to interact with game components, allow
 
 ### Integer Functions
 - **`getComponentIntArg(index: int, componentType: string, argument: string): int`**  
-  Retrieves an integer value for a specified component argument.
+  Retrieves an integer value for a specified component argument. Returns nil if not found.
   
-- **`setComponentIntArg(index: int, componentType: string, argument: string, value: int): void`**  
+- **`setComponentIntArg(index: int, componentType: string, argument: string, value: int): bool`**  
   Sets an integer value for a specified component argument.
 
 ### Float Functions
 - **`getComponentFloatArg(index: int, componentType: string, argument: string): float`**  
-  Retrieves a float value for a specified component argument.
+  Retrieves a float value for a specified component argument. Returns nil if not found.
   
-- **`setComponentFloatArg(index: int, componentType: string, argument: string, value: float): void`**  
+- **`setComponentFloatArg(index: int, componentType: string, argument: string, value: float): bool`**  
   Sets a float value for a specified component argument.
 
 ### String Functions
 - **`getComponentStrArg(index: int, componentType: string, argument: string): string`**  
-  Retrieves a string value for a specified component argument.
+  Retrieves a string value for a specified component argument. Returns nil if not found.
   
-- **`setComponentStrArg(index: int, componentType: string, argument: string, value: string): void`**  
+- **`setComponentStrArg(index: int, componentType: string, argument: string, value: string): bool`**  
   Sets a string value for a specified component argument.
 
 ### Boolean Functions
 - **`getComponentBoolArg(index: int, componentType: string, argument: string): bool`**  
-  Retrieves a boolean value for a specified component argument.
+  Retrieves a boolean value for a specified component argument. Returns nil if not found.
   
-- **`setComponentBoolArg(index: int, componentType: string, argument: string, value: bool): void`**  
+- **`setComponentBoolArg(index: int, componentType: string, argument: string, value: bool): bool`**  
   Sets a boolean value for a specified component argument.
 
 These functions allow precise control and customization of game components through Lua scripting, supporting various data types for a more versatile and dynamic gameplay experience.
