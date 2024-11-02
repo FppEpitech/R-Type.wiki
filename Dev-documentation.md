@@ -6,3 +6,4 @@
 - [Protocol Network](https://github.com/FppEpitech/R-Type/wiki/Protocol-Network)
 - [ABI Network](https://github.com/FppEpitech/R-Type/wiki/ABI-Network)
 - [Scene Configuration](https://github.com/FppEpitech/R-Type/wiki/Scene-Configuration)
+- [Lua Scripting](https://github.com/FppEpitech/R-Type/wiki/Add-Lua-Scripts)
