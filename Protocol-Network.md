@@ -9,7 +9,7 @@ Each message sent via UDP is encapsulated in a packet structured as follows:
 #### Header (12 bytes)
 - **Version (1 byte)**: Protocol version
 - **Message Type (1 byte)**: Identifies the message type
-  - **Server to Client**:
+  - **Message Type List**:
     - `0x00` -> Login Message
     - `0x01` -> Register Message
     - `0x02` -> Logout Message
