@@ -101,3 +101,25 @@ These functions are designed to extract specific information from UDP packets an
 * sendPacketRooms: Sends the client information about all available rooms, ideal for displaying a list of rooms.
 
 * sendPacketRoomCreated: Sends a confirmation message for the creation of a room, containing essential details.
+
+
+
+***
+
+
+
+## Package Formats and Dependencies
+
+### Packets are instances of UDPPacket and contain the data formatted for transmission. Each package uses specific data structures, often encapsulated in objects or types like roomInfo_t. This allows important information, such as user data or connection status to be serialized.
+Examples of Package Structures
+
+* UDPPacket: General package structure with data field.
+
+* roomInfo_t: Contains essential information for the rooms (name, capacity, and additional settings).
+
+## Dependencies
+
+* INetworkUnit: Interface for all network units, whether servers or clients.
+
+* Associated files:
+        1. RoomMessage.hpp: Definition of room messages, used in ABIServer.hpp for interactions with rooms.
