@@ -30,10 +30,14 @@ ABINetwork is a network interface for managing communication between the server 
 The ABINetwork namespace centralizes network functions, and each function manages a specific aspect of client-server communication:
 
 * createServer: Initializes a network unit that acts as a server, allowing connections and the creation of game rooms.
+
 * createClient: Initializes a network unit that acts as client, allowing to receive information from the server and update the graph
 
 
+
 ***
+
+
 
 ## Package Management Functions
 
@@ -56,3 +60,21 @@ These functions are designed to extract specific information from UDP packets an
 * sendUpdateComponent: Transmits component updates through a list of dynamic parameters, used to update the state of an entity in the game.
 
 * sendPacketRoomCreated, sendPacketRooms: Inform customers about the creation of rooms and available rooms.
+
+
+
+***
+
+
+
+## User Management and Authentication
+
+### Authentication:
+* sendPacketLoginAllowed: Sends a response indicating whether the client is allowed to connect.
+
+* getQueueConnection: Retrieves the connection queue to manage pending clients.
+
+### Management of reports:
+* sendPacketAssignToken: Sends the entity ID and a token to the client to uniquely identify the connection.
+
+* sendPacketWrongRoomPassword and sendPacketFullRoom: Inform the customer if password is incorrect or room is full.
