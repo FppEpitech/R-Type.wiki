@@ -45,7 +45,7 @@ Contains data specific to the type of message.
 
     * Server -> Client:
        - True if Client have right Username and Password.
-       > Or
+       - **OR**
        - False if Client doesn't have right Username and Password.
 
 2. **Message Type `0x01` (Register Message)**:
