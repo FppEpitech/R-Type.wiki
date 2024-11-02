@@ -76,6 +76,10 @@ Contains data specific to the type of message.
 #### Checksum (2 bytes)
 Used to check data integrity. The checksum is calculated on the whole packet (header + payload) using a simple checksum.
 
+
+***
+
+
 ### Example Packet
 
 **Header (12 bytes):**
