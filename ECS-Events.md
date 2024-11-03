@@ -1,6 +1,6 @@
 ## What's an Event?
 
-An **Event** is a piece of logic that can contain data. Events are sent in a queue, then they are listened in applications. An event can be sent everywhere you have access to the registry and are all added in the same queue. The queue is emptied in the event listener, which is run in the applications. An Event is handler by systems that are badly named **Event Handlers**.
+An **Event** is a piece of logic that can contain data. An event can be sent everywhere you have access to the registry and are all added in the same queue. The queue is emptied in the event listener, which is run in the applications. An Event is handler by systems that are badly named **Event Handlers**.
 
 ### How to Write One
 
