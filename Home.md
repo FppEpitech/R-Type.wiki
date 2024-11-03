@@ -5,4 +5,5 @@
 
 The other documents are:
 - [Readme](https://github.com/FppEpitech/R-Type/wiki/readme)
+- [Commit Convention](https://github.com/FppEpitech/R-Type/wiki/Commit-Convention)
 - [Doxygen Documentation](https://github.com/FppEpitech/R-Type/wiki/DoxygenDoc.pdf)
