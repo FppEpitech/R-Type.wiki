@@ -80,3 +80,8 @@ TextureRect, parses:
 Velocity, parses:
 
 ![image](https://github.com/user-attachments/assets/1d0c9121-f119-4d45-b45c-b2bc8379aa31)
+
+
+Velocity3D, parses:
+
+![image](https://github.com/user-attachments/assets/264fdbc9-2cb6-4161-a725-70c87cc3b6c3)
