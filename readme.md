@@ -216,6 +216,10 @@ And the client:
 ```
 ./r-type_client
 ```
+
+Play on singleplayer if you don't have any friend. If you have play in multiplayer and put the server ip and port.
+Register yourself and login, create or join a room and enjoy yourself.
+
 ## How to launch tests ?
 First, download the repository from Github, then compile it with:
 ```
@@ -226,6 +230,3 @@ Then, go to the **build/tests/** folder and run:
 ```
 ctest
 ```
-
-# Documentation
-Here the project documentation: [SlimWiki](https://slimwiki.com/6fvu0f5pu/getting-started-nqdxve9qg-/welcome)
