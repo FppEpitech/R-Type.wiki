@@ -242,3 +242,5 @@ Basically, to create a new scene, fill your json file with this:
 ```
 
 This is the base of a scene, then, you can just add key binds, entities, systems, etc... as you wish for your scene.
+
+Don't forget to check [all other documentation](https://github.com/FppEpitech/R-Type/wiki/Dev-documentation) to be able to create your own scene.
