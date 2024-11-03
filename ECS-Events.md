@@ -1,6 +1,6 @@
 ## What's an Event?
 
-An **Event** is a piece of logic that can contain data. An event can be sent everywhere you have access to the registry and are all added in the same queue. The queue is emptied in the event listener, which is in the applications. Events are handled by systems that are badly named [**Event Handlers**](https://github.com/FppEpitech/R-Type/wiki/ECS-EventHandlers).
+An **Event** is a piece of logic that can contain data. An event can be sent everywhere you have access to the registry and are all added in the same queue. The queue is emptied in the event listener, which is in the applications. Events are handled by systems that are badly named [**Event Handlers**](https://github.com/FppEpitech/R-Type/wiki/ECS-Event-Handlers).
 
 ### How to Write One
 
