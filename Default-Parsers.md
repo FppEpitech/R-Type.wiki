@@ -1,148 +1,82 @@
-### Here's a list of all default components and what do they contain:
+### Here's a list of all default parsers and what do they parse:
 
 
-Button State, contains:
-- The state of a button:
- 
-![image](https://github.com/user-attachments/assets/170cf0aa-cfca-476d-b63b-284b70109e21)
+Button State, parses:
 
-ButtonTexturePath, contains:
-- A texture path for the none state
-- A texture path for the hover state
-- A texture path for the clicked state
-- A texture path for the pressed state
+![image](https://github.com/user-attachments/assets/6b328024-7d43-4d2e-b93c-54c2b993f9da)
 
-CanJump, contains:
-- A boolean to tell if the entity can jump or not.
+ButtonTexturePath, parses:
 
-Checkable, contains:
-- A boolean to tell if the entity is checkable
+![image](https://github.com/user-attachments/assets/9c709c7c-4349-49e7-ae69-aac2b7fc1ba9)
 
-Clickable, contains:
-- A callback which is used when the entity is clicked
+ColliderDamage, parses:
 
-ColliderDamage, contains:
-- A float for the damage the entity does in 3d when colliding something
+![image](https://github.com/user-attachments/assets/a385279b-4c4f-4f3e-9e6d-aa5f6f0abe76)
 
-Colour, contains:
-- r The red colour
-- g The green colour
-- b The blue colour
-- a The alpha colour
+Colour, parses:
 
-DefaultText, contains:
-- The default text of an entity
+![image](https://github.com/user-attachments/assets/8131db21-844f-43ee-9b57-7ee003d2ad46)
 
-Draw, contains:
-- A boolean to tell if the entity needs to be draw or not
+DefaultText, parses:
 
-Editable, contains:
-- A boolean to tell if the entity can be edited
+![image](https://github.com/user-attachments/assets/a983fd56-a45b-4a6d-ba0b-4184d911d93e)
 
-EntityId, contains:
-- An index of an entity
+FontPath, parses:
 
-FontPath, contains:
-- The path to a font (for a text)
+![image](https://github.com/user-attachments/assets/90965b08-fb73-4801-b300-9351c63ff99a)
 
-Gravity, contains:
-- The gravity for the 3 axes (x, y and z)
+Gravity, parses:
 
-HitBox, contains:
-- A list of HitBoxes. A HitBox looks like this:
+![image](https://github.com/user-attachments/assets/b4e2793b-1eaa-41d3-a0c2-9566644c98ee)
 
-![image](https://github.com/user-attachments/assets/7852fefa-adc5-404f-9241-6daee04f8bcc)
+ObjPath, parses:
 
-MaterialMap, contains:
-- A List of paths of materials
-- A list of indexes of materials
-- A list of types of materials which looks like this:
+![image](https://github.com/user-attachments/assets/23826f9a-404a-4c0c-9eed-b495e4be9f23)
 
-![image](https://github.com/user-attachments/assets/a42aa64a-a0ea-48ec-ae1c-a45348ee4c0f)
+Position2D, parses:
 
-Music, contains:
-- A value for the volume of the music
-- A value for the pitch of the music
-- A value for the path to the music
+![image](https://github.com/user-attachments/assets/60f9b28d-e0de-4d69-a60f-a715a89a474a)
 
-NetworkConnection, contains:
-- A boolean that tells the status of connection
-- The server IP
-- The server Port
+Position3D, parses:
 
-ObjPath, contains:
-- The path to the obj file
+![image](https://github.com/user-attachments/assets/65afe538-770a-410b-a381-246de63a2c9b)
 
-Player, contains:
-- The token for the server connection
-- A boolean that tells if he's alive
+Scale, parses:
 
-Position2D, contains:
-- The position in x
-- The position in y
+![image](https://github.com/user-attachments/assets/9dcb5197-8cda-423a-a222-ceae64234c6b)
 
-Position3D, contains:
-- The position in x
-- The position in y
-- The position in z
+Size1D, parses:
 
-Scale, contains:
-- The scale factor of an entity
+![image](https://github.com/user-attachments/assets/37b7ef1d-7d6e-486f-b494-6420b59e9029)
 
-Size1D, contains:
-- The size of the 1D values (texts)
+Speed, parses:
 
-Sound, contains:
-- A value for the volume of the sound
-- A value for the pitch of the sound
-- A value for the path to the sound
+![image](https://github.com/user-attachments/assets/6fbcba67-7c24-4dbd-8676-3d2a8c9faa1a)
 
-Speed, contains:
-- A value for the speed in x
-- A value for the speed in y
-- A framerate for the speed
+Speed3D, parses:
 
-Speed3D, contains:
-- A value for the speed in x
-- A value for the speed in y
-- A value for the speed in z
-- A framerate for the speed
+![image](https://github.com/user-attachments/assets/b4d91d3e-62c7-45aa-8407-e4993247e51c)
 
-SpriteSheetAnimation, contains:
-- The number of frames of a sprite sheet
-- The time elapsed since the last frame change
-- Time for each frame to be displayed
-- The vector direction x to change the texture rect left
-- The vector direction y to change the texture rect top
-- The position of the first frame in x
-- The position of the first frame in y
-- The index of the current frame
-- A boolean to specify a reverse mod (or not)
+SpriteSheetAnimation, parses:
 
-Text, contains:
-- A text
+![image](https://github.com/user-attachments/assets/ac52a234-7625-4213-b3a1-aa9d6e8a668f)
 
-TextLimit, contains:
-- A number of characters as a text limit
+Text, parses:
 
-TextPosition, contains:
-- A position in x for a text
-- A position in y for a text
+![image](https://github.com/user-attachments/assets/a12c8e06-2041-4fab-bae4-e09a66e50168)
 
-TexturePath, contains:
-- A path to the texture
+TextLimit, parses:
 
-TextureRect, contains:
-- The path to open
-- All for coordinates of the rectangle (top left, top right, bottom left, bottom right)
+![image](https://github.com/user-attachments/assets/49b09cfb-645a-46cf-a4a8-4d132a92eba9)
 
-Velocity, contains:
-- The velocity in x
-- The velocity in y
-- The framerate of the velocity
+TextPosition, parses:
 
-Velocity, contains:
-- The velocity in x
-- The velocity in y
-- The velocity in z
-- The framerate of the velocity
+![image](https://github.com/user-attachments/assets/22b9a009-2f5c-49b2-9459-641690f845aa)
+
+TextureRect, parses:
+
+![image](https://github.com/user-attachments/assets/02ab71c1-9d19-42b6-af8b-6f6e49fcc6e1)
+
+Velocity, parses:
+
+![image](https://github.com/user-attachments/assets/1d0c9121-f119-4d45-b45c-b2bc8379aa31)
