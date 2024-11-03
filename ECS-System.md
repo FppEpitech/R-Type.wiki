@@ -120,7 +120,7 @@ Compile your System with this command in your terminal:
 g++ -fPIC -shared -o theNameOfYourSystem.so yourFile.cpp yourComponent1.a yourComponent2.a ...
 ```
 
-Don't forget to add all the needed components and parsers at the compilation to avoid errors.
+Don't forget to add all the needed components at the compilation to avoid errors.
 
 Replace `theNameOfYourSystem` by the name you want to give to your `System file`, `yourFile.cpp` by the `MovementSystem.cpp` and `yourComponent1.a`, etc... by the right names.
 
