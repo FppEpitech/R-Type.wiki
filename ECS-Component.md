@@ -53,5 +53,11 @@ public:
 };
 ```
 
-Now you've created your file, you'll be able to compile it in your systems. It's up to the systems to compile the components they need to use them.
+Now you've created your file, you'll be able to compile it in your systems. It's up to the systems to compile the components they need to use.
 
+```shell
+g++ -c yourFile.cpp
+ar rvs youComponentName.a yourFile.o 
+```
+
+Finally, place your file `.a` in the **Game/Engine/ folder**. The components will be automatically linked when the game Engine will be running.
