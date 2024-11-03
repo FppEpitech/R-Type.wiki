@@ -19,13 +19,13 @@
 
 - [Scene Configuration](https://github.com/FppEpitech/R-Type/wiki/Scene-Configuration)
 
-- [Default Components]()
+- [Default Components](https://github.com/FppEpitech/R-Type/wiki/Default-Components)
 
-- [Default Parsers]()
+- [Default Parsers](https://github.com/FppEpitech/R-Type/wiki/Default-Parsers)
 
-- [Default Systems]()
+- [Default Systems](https://github.com/FppEpitech/R-Type/wiki/Default-Systems)
 
-- [Default Event Handlers]()
+- [Default Event Handlers](https://github.com/FppEpitech/R-Type/wiki/Default-Event-Handlers)
 
 To implement yours, please see the [Engine Doc](#Engine)
 
