@@ -19,13 +19,11 @@
 
 - [Scene Configuration](https://github.com/FppEpitech/R-Type/wiki/Scene-Configuration)
 
-- [Default System]()
+- [Default Components]()
 
-- [Default Component]()
+- [Default Parsers]()
 
-- [Default Parser]()
-
-- [Default Events]()
+- [Default Systems]()
 
 - [Default Event Handlers]()
 
