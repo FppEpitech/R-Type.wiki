@@ -217,14 +217,6 @@ There are also event handlers, that are systems that executes only when triggere
 
 ### How to write your own configuration ?
 
-To write your own configuration file, you'll need to think about which key binds do you want to set up or not, and to which action will they be linked. Either switching scene or running a system.
-
-You'll also need to think about which entities you'll need, from which systems are they going to be composed, and how many you'll need.
-
-Then, what network updates do you need, and which menus do you want to link to which scenes.
-
-Finally, don't forget to list all the systems of the scene.
-
 Basically, to create a new scene, fill your json file with this:
 ```json
 {
