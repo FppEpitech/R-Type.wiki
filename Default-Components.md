@@ -141,7 +141,7 @@ Velocity, contains:
 - The velocity in y
 - The framerate of the velocity
 
-Velocity, contains:
+Velocity3D, contains:
 - The velocity in x
 - The velocity in y
 - The velocity in z
