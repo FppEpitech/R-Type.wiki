@@ -117,8 +117,10 @@ This function will return our System class previously created, the `EXPORT_SYMBO
 Compile your System with this command in your terminal:
 
 ```shell
-g++ -fPIC -shared -o theNameOfYourSystem.so yourFile.cpp
+g++ -fPIC -shared -o theNameOfYourSystem.so yourFile.cpp yourComponent.cpp
 ```
+
+Don't forget to add all the needed components and parsers at the compilation to avoid errors.
 
 Replace `theNameOfYourSystem` by the name you want to give to your `System file`, and `yourFile.cpp` by the `MovementSystem.cpp`.
 
