@@ -17,6 +17,9 @@
 
 ### Create Game
 
+To create a game, you'll need to create a `json` as your scene and configure it.
+Then, create your own component, systems, parsers and event handlers to create our game behaviour.
+
 - [Scene Configuration](https://github.com/FppEpitech/R-Type/wiki/Scene-Configuration)
 
 - [Default Components](https://github.com/FppEpitech/R-Type/wiki/Default-Components)
